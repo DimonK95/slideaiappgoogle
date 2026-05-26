@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Slide AI</title>
+  <meta name="description" content="Privacy Policy for the Slide AI application by Nexwit Ltd." />
+  <style>
+    :root{
+      --bg:#0b0f19;
+      --card:#0f1629;
+      --text:#e9eefc;
+      --muted:#aab6d6;
+      --line:rgba(255,255,255,.10);
+      --accent:#7c9cff;
+      --accent2:#67e8f9;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background:
+        radial-gradient(1200px 700px at 20% -10%, rgba(124,156,255,.35), transparent 60%),
+        radial-gradient(900px 600px at 90% 10%, rgba(103,232,249,.25), transparent 55%),
+        radial-gradient(900px 600px at 40% 110%, rgba(124,156,255,.18), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 60px}
+    header{display:flex; gap:16px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; margin-bottom:18px}
+    .brand{display:flex; flex-direction:column; gap:6px}
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      border-radius:999px;
+      width:fit-content;
+      color:var(--muted);
+      font-size:13px;
+    }
+    h1{margin:8px 0 0; font-size:28px; letter-spacing:.2px; line-height:1.2}
+    .subtitle{margin:8px 0 0; color:var(--muted); max-width:70ch; font-size:14px}
+    .actions{display:flex; gap:10px; align-items:center}
+    .btn{
+      appearance:none;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      border-radius:12px;
+      padding:10px 12px;
+      cursor:pointer;
+      font-weight:600;
+      font-size:14px;
+    }
+    .btn:hover{background:rgba(255,255,255,.09); border-color:rgba(255,255,255,.16)}
+    .btn.primary{border-color:rgba(124,156,255,.35); background:linear-gradient(135deg, rgba(124,156,255,.22), rgba(103,232,249,.14))}
+    .grid{display:grid; grid-template-columns:1fr; gap:14px}
+    @media (min-width:900px){.grid{grid-template-columns:320px 1fr; align-items:start}}
+    .card{
+      background:rgba(15,22,41,.78);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(10px);
+    }
+    .toc{padding:14px; position:sticky; top:14px}
+    .toc h2{margin:0 0 10px; font-size:14px; color:var(--muted); letter-spacing:.3px; text-transform:uppercase}
+    .toc a{display:block; padding:8px 10px; border-radius:10px; color:var(--text); opacity:.92; border:1px solid transparent; font-size:14px}
+    .toc a:hover{background:rgba(255,255,255,.06); border-color:var(--line); text-decoration:none}
+    .toc .small{margin-top:10px; padding-top:10px; border-top:1px solid var(--line); color:var(--muted); font-size:12px}
+    main.card{padding:18px}
+    section{padding:14px 0; border-top:1px solid var(--line)}
+    section:first-of-type{border-top:none}
+    h3{margin:0 0 8px; font-size:18px; letter-spacing:.2px}
+    p{margin:8px 0; color:rgba(233,238,252,.95)}
+    ul{margin:8px 0 8px 20px; padding:0}
+    li{margin:6px 0; color:rgba(233,238,252,.95)}
+    .meta{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; color:var(--muted); font-size:13px}
+    .callout{
+      border:1px solid rgba(124,156,255,.26);
+      background:linear-gradient(135deg, rgba(124,156,255,.14), rgba(103,232,249,.08));
+      padding:12px;
+      border-radius:14px;
+      margin:12px 0 0;
+      color:rgba(233,238,252,.95);
+    }
+    .footer{margin-top:14px; color:var(--muted); font-size:12px; text-align:center; padding-top:14px; border-top:1px solid var(--line)}
+    @media print{
+      body{background:#fff;color:#000}
+      .card{box-shadow:none; backdrop-filter:none; background:#fff; border-color:#ddd}
+      .toc,.actions{display:none !important}
+      a{color:#000; text-decoration:none}
+      section{border-color:#e5e5e5}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge">Privacy Policy • Mobile Application</div>
+        <h1>Privacy Policy<br/> <span style="color:var(--accent)">Slide AI</span></h1>
+        <div class="subtitle">
+          This Privacy Policy explains how Slide AI collects, uses, stores, and shares information when you use the application for creating presentations with AI technologies.
+        </div>
+        <div class="meta">
+          <div>Effective date: <strong>26 May 2026</strong></div>
+          <div>Company: <strong>Nexwit Ltd</strong></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" onclick="window.print()">Print / PDF</button>
+        <button class="btn" onclick="copyPolicy()">Copy text</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <nav class="card toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#s1">1. Who We Are</a>
+        <a href="#s2">2. What Slide AI Does</a>
+        <a href="#s3">3. Information We Collect</a>
+        <a href="#s4">4. How We Use Information</a>
+        <a href="#s5">5. AI Providers and Third Parties</a>
+        <a href="#s6">6. No Responsibility for AI Output</a>
+        <a href="#s7">7. Data Sharing</a>
+        <a href="#s8">8. Payments</a>
+        <a href="#s9">9. Retention and Security</a>
+        <a href="#s10">10. Your Rights</a>
+        <a href="#s11">11. Children</a>
+        <a href="#s12">12. International Transfers</a>
+        <a href="#s13">13. Changes</a>
+        <a href="#s14">14. Contact</a>
+        <div class="small">This page is intended for publication as the privacy policy URL for app stores and product listings.</div>
+      </nav>
+
+      <main class="card" id="policy">
+        <section id="s1">
+          <h3>1. Who We Are</h3>
+          <p>This Privacy Policy applies to the Slide AI application operated by <strong>Nexwit Ltd</strong>, Company No. <strong>17142062</strong>, registered in England &amp; Wales.</p>
+          <p>Registered address: <strong>35 Woodbrook Road, Loughborough, LE11 3QB, United Kingdom</strong>.</p>
+          <p>Phone: <a href="tel:+447895855769">+44 7895 855769</a>.</p>
+        </section>
+
+        <section id="s2">
+          <h3>2. What Slide AI Does</h3>
+          <p>Slide AI helps users create presentations, slide outlines, slide text, speaker notes, ideas, and related presentation materials using artificial intelligence and automated content-generation technologies.</p>
+          <p>The application may process text prompts, topics, instructions, files, links, images, or other materials that you choose to provide in order to generate presentation-related output.</p>
+          <div class="callout">AI-generated materials are provided for informational, creative, and productivity purposes only. You are responsible for reviewing and deciding whether to use any generated output.</div>
+        </section>
+
+        <section id="s3">
+          <h3>3. Information We Collect</h3>
+          <p>Depending on how you use Slide AI, we may collect and process:</p>
+          <ul>
+            <li>account or profile information, if you create an account or sign in;</li>
+            <li>contact information that you provide to us, such as email address or support messages;</li>
+            <li>prompts, presentation topics, uploaded content, files, images, links, and other materials submitted to the application;</li>
+            <li>generated presentation content and related outputs;</li>
+            <li>technical information such as device type, operating system, app version, logs, diagnostics, crash reports, IP address, and approximate location derived from technical data;</li>
+            <li>usage information, including features used, generation counts, subscription status, and interaction events;</li>
+            <li>payment and subscription status information needed to provide paid features.</li>
+          </ul>
+        </section>
+
+        <section id="s4">
+          <h3>4. How We Use Information</h3>
+          <p>We use information to:</p>
+          <ul>
+            <li>provide, operate, and improve Slide AI;</li>
+            <li>generate presentations and presentation-related materials based on your requests;</li>
+            <li>manage accounts, subscriptions, limits, credits, and access to paid features;</li>
+            <li>provide customer support and respond to enquiries;</li>
+            <li>detect, prevent, and investigate misuse, fraud, security incidents, and technical issues;</li>
+            <li>comply with legal obligations and enforce applicable terms.</li>
+          </ul>
+        </section>
+
+        <section id="s5">
+          <h3>5. AI Providers and Third Parties</h3>
+          <p>Slide AI may use third-party artificial intelligence models, APIs, cloud infrastructure, analytics providers, payment providers, and other service providers to operate the application.</p>
+          <p>These third-party AI providers may include external and foreign neural-network services. Your prompts, uploaded materials, generated content, and related technical data may be transmitted to such providers when necessary to generate or process presentation content.</p>
+          <p>We do not control the internal operation, training policies, availability, accuracy, moderation decisions, or technical limitations of third-party AI systems. Their services may be provided from jurisdictions outside your country.</p>
+        </section>
+
+        <section id="s6">
+          <h3>6. No Responsibility for AI Output</h3>
+          <p>AI-generated output may be inaccurate, incomplete, outdated, misleading, offensive, unsuitable, or similar to third-party materials. Slide AI does not guarantee that generated presentations, text, images, ideas, design elements, or other outputs will be correct, unique, lawful, suitable for a specific purpose, free from errors, or free from third-party rights claims.</p>
+          <p>To the maximum extent permitted by law, Nexwit Ltd is not responsible for:</p>
+          <ul>
+            <li>the content, quality, accuracy, legality, originality, or usefulness of generated output;</li>
+            <li>decisions, publications, presentations, business actions, or other actions taken based on generated output;</li>
+            <li>direct, indirect, incidental, consequential, reputational, commercial, or financial losses arising from use of the application or generated materials;</li>
+            <li>third-party claims related to materials you upload or outputs you use;</li>
+            <li>errors, downtime, limits, refusals, moderation, or failures of third-party AI providers and other service providers.</li>
+          </ul>
+          <p>You must independently review, edit, fact-check, and clear rights for any output before using it publicly, commercially, professionally, or in any important context.</p>
+        </section>
+
+        <section id="s7">
+          <h3>7. Data Sharing</h3>
+          <p>We may share information with:</p>
+          <ul>
+            <li>AI model and API providers used to generate or process presentations;</li>
+            <li>hosting, cloud, database, analytics, diagnostics, and infrastructure providers;</li>
+            <li>payment processors and app stores for subscription and billing purposes;</li>
+            <li>professional advisers, regulators, courts, law enforcement, or other parties where required by law or to protect rights and safety;</li>
+            <li>successors or buyers in connection with a business transfer, merger, restructuring, or asset sale.</li>
+          </ul>
+        </section>
+
+        <section id="s8">
+          <h3>8. Payments</h3>
+          <p>If you purchase a subscription or paid feature, payments may be processed by an app store or third-party payment provider. We do not store full bank card details. We may receive payment status, subscription identifiers, renewal status, transaction metadata, and related billing information needed to provide paid access.</p>
+        </section>
+
+        <section id="s9">
+          <h3>9. Retention and Security</h3>
+          <p>We keep information for as long as reasonably necessary to provide Slide AI, maintain records, resolve disputes, comply with legal obligations, improve the application, and protect our rights.</p>
+          <p>We use reasonable technical and organisational measures to protect information. However, no electronic service, network, storage system, or AI provider can be guaranteed to be completely secure or error-free.</p>
+        </section>
+
+        <section id="s10">
+          <h3>10. Your Rights</h3>
+          <p>Depending on your location and applicable law, you may have rights to request access, correction, deletion, restriction, objection, portability, or withdrawal of consent in relation to your personal data.</p>
+          <p>To exercise your rights, contact us using the details below. We may need to verify your identity before responding.</p>
+        </section>
+
+        <section id="s11">
+          <h3>11. Children</h3>
+          <p>Slide AI is not intended for children under the age required by applicable law to use online services without parental consent. If you believe a child has provided personal data to us without appropriate consent, please contact us.</p>
+        </section>
+
+        <section id="s12">
+          <h3>12. International Transfers</h3>
+          <p>Because Slide AI may use foreign cloud, AI, analytics, and infrastructure providers, your information may be processed in countries outside the United Kingdom or your country of residence. Where required, we rely on appropriate legal mechanisms or safeguards for such transfers.</p>
+        </section>
+
+        <section id="s13">
+          <h3>13. Changes to This Policy</h3>
+          <p>We may update this Privacy Policy from time to time. The updated version will be published on this page with a new effective date. Continued use of Slide AI after publication means that the updated policy applies to your use of the application.</p>
+        </section>
+
+        <section id="s14">
+          <h3>14. Contact</h3>
+          <p><strong>Nexwit Ltd</strong><br/>
+             Company No. 17142062<br/>
+             Registered in England &amp; Wales<br/>
+             35 Woodbrook Road, Loughborough, LE11 3QB, United Kingdom<br/>
+             Phone: <a href="tel:+447895855769">+44 7895 855769</a></p>
+          <div class="footer">
+            © <span id="year"></span> Slide AI. All rights reserved.
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function copyPolicy() {
+      const el = document.getElementById('policy');
+      const text = el.innerText.replace(/\n{3,}/g, "\n\n").trim();
+      navigator.clipboard.writeText(text)
+        .then(() => toast("Copied"))
+        .catch(() => toast("Copy failed"));
+    }
+
+    function toast(msg){
+      let t = document.getElementById('toast');
+      if(!t){
+        t = document.createElement('div');
+        t.id = 'toast';
+        t.style.position = 'fixed';
+        t.style.left = '50%';
+        t.style.bottom = '22px';
+        t.style.transform = 'translateX(-50%)';
+        t.style.padding = '10px 12px';
+        t.style.borderRadius = '12px';
+        t.style.background = 'rgba(15,22,41,.92)';
+        t.style.border = '1px solid rgba(255,255,255,.14)';
+        t.style.color = 'rgba(233,238,252,.98)';
+        t.style.backdropFilter = 'blur(10px)';
+        t.style.boxShadow = '0 12px 30px rgba(0,0,0,.35)';
+        t.style.fontWeight = '600';
+        t.style.zIndex = '9999';
+        document.body.appendChild(t);
+      }
+      t.textContent = msg;
+      t.style.opacity = '1';
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(()=>{ t.style.opacity='0'; }, 1800);
+    }
+  </script>
+</body>
+</html>
